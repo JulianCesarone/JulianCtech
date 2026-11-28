@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JulianC · Servicio técnico de PC en Bahía Blanca</title>
+<meta name="description" content="Servicio técnico de PC en Bahía Blanca: instalación de Windows, programas, mantenimiento y eliminación de virus. Explicado simple.">
+<style>
+:root{--bg:#f3f6fa;--surface:#fff;--ink:#14202b;--muted:#54627a;--line:#d6dee8;--accent:#1769c2;--navy:#0d2540;--navy-ink:#f2f7fc;--navy-muted:#b8c9dd;--wa:#128c4a;--wa-ink:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1118;--surface:#141d27;--ink:#e8eef4;--muted:#9aabbb;--line:#25323f;--accent:#6bb3f0;--navy:#10253d;--wa:#2fbf71;--wa-ink:#06180e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1118;--surface:#141d27;--ink:#e8eef4;--muted:#9aabbb;--line:#25323f;--accent:#6bb3f0;--navy:#10253d;--wa:#2fbf71;--wa-ink:#06180e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:1.0625rem;line-height:1.6}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{background:var(--navy);color:var(--navy-ink)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:.01em}
+nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+nav a{color:var(--navy-ink);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--wa);color:var(--wa-ink);font-weight:700;text-decoration:none;padding:.85rem 1.4rem;border-radius:.6rem;border:2px solid var(--wa)}
+.btn.ghost{background:transparent;color:var(--navy-ink);border-color:var(--navy-muted)}
+.btn:hover{filter:brightness(1.1)}
+.hero{padding:3rem 0 3.5rem}
+h1{font-size:clamp(2.1rem,6.5vw,3.4rem);line-height:1.08;letter-spacing:-.025em;margin:0 0 1rem;font-weight:800;max-width:18ch}
+.lead{font-size:1.2rem;color:var(--navy-muted);max-width:36rem;margin:0 0 1.7rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+section{padding:3rem 0}
+h2{font-size:1.7rem;letter-spacing:-.02em;margin:0 0 .5rem}
+.sub{color:var(--muted);margin:0 0 1.6rem;max-width:38rem}
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.7rem 1.5rem}
+.checks li::before{content:"✓";color:var(--wa);font-weight:800;margin-right:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:.5rem;padding:1.3rem 1.3rem 1.4rem}
+.card .ico{font-size:1.9rem;line-height:1;display:block;margin-bottom:.7rem}
+.card h3{margin:0 0 .35rem;font-size:1.15rem}
+.card p{margin:0;color:var(--muted)}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;counter-reset:s}
+ol.steps li{counter-increment:s;border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1rem}
+ol.steps li::before{content:counter(s);display:block;font-weight:800;font-size:1.6rem;color:var(--accent);line-height:1.2}
+ol.steps strong{display:block}
+ol.steps span{color:var(--muted)}
+.about p{max-width:40rem;margin:0 0 1rem}
+.contact{background:var(--navy);color:var(--navy-ink);text-align:center}
+.contact h2{margin-bottom:.6rem}
+.contact p{color:var(--navy-muted);margin:0 auto 1.5rem;max-width:32rem}
+.contact .cta{justify-content:center}
+.contact a:not(.btn){color:var(--navy-ink)}
+footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.92rem;text-align:center}
+footer p{margin:.2rem 0}
+.wa-float{position:fixed;right:0;bottom:0;padding:0 1rem calc(1rem + env(safe-area-inset-bottom,0px)) 0;z-index:5}
+.wa-float a{display:flex;align-items:center;justify-content:center;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--wa);color:var(--wa-ink);font-size:1.7rem;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.top{position:relative;overflow:hidden}
+.top>.wrap{position:relative;z-index:1}
+.top::before,.top::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.4;pointer-events:none}
+.top::before{width:22rem;height:22rem;background:#1769c2;right:-6rem;top:-5rem;animation:drift 14s ease-in-out infinite alternate}
+.top::after{width:16rem;height:16rem;background:#2fbf71;right:10rem;bottom:-8rem;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-3rem,2rem) scale(1.18)}}
+@keyframes rise{from{opacity:0;transform:translateY(1.2rem)}to{opacity:1;transform:none}}
+.hero h1{animation:rise .8s ease both}
+.hero .lead{animation:rise .8s .15s ease both}
+.hero .cta{animation:rise .8s .3s ease both}
+.shine{background:linear-gradient(90deg,#6bb3f0,#2fbf71,#6bb3f0);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 5s linear infinite}
+@keyframes sweep{to{background-position:-200% 0}}
+.btn{transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px)}
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.card .ico{display:inline-block;transition:transform .3s}
+.card:hover .ico{transform:scale(1.2) rotate(-8deg)}
+.js .reveal{opacity:0;transform:translateY(1.5rem);transition:opacity .7s,transform .7s}
+.js .reveal.in{opacity:1;transform:none}
+.wa-float a{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,191,113,.6),0 3px 10px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 16px rgba(47,191,113,0),0 3px 10px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0),0 3px 10px rgba(0,0,0,.3)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:560px){nav ul{display:none}}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="wrap">
+<nav>
+  <span class="brand">JULIANC</span>
+  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#como-trabajo">Cómo trabajo</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</nav>
+<div class="hero">
+  <h1>Tu PC al <span class="shine">máximo rendimiento.</span></h1>
+  <p class="lead">Soluciones tecnológicas simples y sin complicaciones. Me encargo de ayudarte con tus equipos y te explico todo de manera clara.</p>
+  <div class="cta">
+    <a class="btn" href="https://wa.me/5492914238364?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20tengo%20un%20problema%20con%20mi%20PC%3A%20">Consultar por WhatsApp</a>
+    <a class="btn ghost" href="#servicios">Ver servicios</a>
+  </div>
+</div>
+</div>
+</div>
+
+<main>
+<section>
+<div class="wrap">
+  <h2>¿Qué hacemos?</h2>
+  <p class="sub">Ayudo a personas y pequeños negocios a que su computadora ande rápido, segura y sin vueltas.</p>
+  <ul class="checks">
+    <li>Instalación de Windows</li>
+    <li>Instalación de programas</li>
+    <li>Mantenimiento de software</li>
+    <li>Mantenimiento de hardware</li>
+    <li>Eliminación de virus</li>
+    <li>Servicio técnico</li>
+  </ul>
+</div>
+</section>
+
+<section id="servicios" class="alt">
+<div class="wrap">
+  <h2>Servicios</h2>
+  <p class="sub">Soluciones simples para los problemas más comunes de tu PC o notebook.</p>
+  <div class="grid">
+    <div class="card"><span class="ico">🛠️</span><h3>Servicio técnico</h3><p>Tu equipo anda mal y no sabés por qué. Lo reviso, te cuento qué tiene y te propongo la solución.</p></div>
+    <div class="card"><span class="ico">🪟</span><h3>Instalación de Windows</h3><p>Instalación limpia con controladores y programas esenciales. Antes de empezar, resguardo tus archivos.</p></div>
+    <div class="card"><span class="ico">⚙️</span><h3>Mantenimiento de software</h3><p>Limpieza, actualizaciones y ajustes para que tu PC vuelva a responder rápido y sin errores.</p></div>
+    <div class="card"><span class="ico">🔧</span><h3>Mantenimiento de hardware</h3><p>Limpieza interna del equipo y revisión del estado de ventiladores, disco y memoria.</p></div>
+    <div class="card"><span class="ico">💿</span><h3>Instalación de programas</h3><p>Instalo y configuro lo que necesites: navegador, Office, antivirus, impresora y más.</p></div>
+    <div class="card"><span class="ico">🛡️</span><h3>Eliminación de virus</h3><p>Limpio tu equipo de virus y programas molestos, y lo dejo protegido para que no vuelvan.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="como-trabajo">
+<div class="wrap">
+  <h2>Cómo trabajo</h2>
+  <p class="sub">Sin sorpresas: sabés qué se hace y cuánto cuesta antes de empezar.</p>
+  <ol class="steps">
+    <li><strong>Me escribís</strong><span>Contame por WhatsApp qué le pasa a tu equipo.</span></li>
+    <li><strong>Retiro tu equipo</strong><span>Lo reviso y te paso el presupuesto antes de tocar nada.</span></li>
+    <li><strong>Lo arreglo</strong><span>Con tu aprobación, lo dejo funcionando.</span></li>
+    <li><strong>Te lo devuelvo</strong><span>Con garantía de 30 días y te explico qué hice.</span></li>
+  </ol>
+</div>
+</section>
+
+<section id="sobre-mi" class="alt about">
+<div class="wrap">
+  <h2>Sobre mí</h2>
+  <p>Soy Julián y estoy construyendo mi camino en el mundo de la tecnología. Me interesa ofrecer soluciones prácticas, brindar una atención cercana y ayudar a que la tecnología sea más fácil para todos.</p>
+  <p>Trabajo con responsabilidad, paciencia y compromiso, buscando que cada persona entienda qué necesita su equipo y cómo puedo ayudarla.</p>
+</div>
+</section>
+
+<section id="contacto" class="contact">
+<div class="wrap">
+  <h2>¿Tu PC anda mal?</h2>
+  <p>Contactame para recibir asesoramiento y presupuesto. Te respondo a la brevedad.</p>
+  <div class="cta">
+    <a class="btn" href="https://wa.me/5492914238364?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20tengo%20un%20problema%20con%20mi%20PC%3A%20">WhatsApp</a>
+    <a class="btn ghost" href="mailto:Juliancesarone1@gmail.com?subject=Consulta%20de%20servicio%20t%C3%A9cnico">Enviar email</a>
+  </div>
+</div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 JulianC. Servicio técnico en Bahía Blanca.</p>
+  <p>WhatsApp +54 291 423-8364. Email <a href="mailto:Juliancesarone1@gmail.com">Juliancesarone1@gmail.com</a></p>
+</footer>
+
+<div class="wa-float"><a href="https://wa.me/5492914238364?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20tengo%20un%20problema%20con%20mi%20PC%3A%20" aria-label="Escribir por WhatsApp">💬</a></div>
+<script>
+(function(){
+ var d=document.documentElement;
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ d.classList.add('js');
+ var els=document.querySelectorAll('main .card,main ol.steps li,main h2,main .sub,main .checks li,main .about p');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.classList.remove('reveal','in');t.style.transitionDelay=''},1200)}})},{threshold:.15});
+ els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4*90)+'ms';io.observe(el)});
+})();
+</script>
+</body>
+</html>
